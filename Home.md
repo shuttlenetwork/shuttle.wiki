@@ -1,24 +1,25 @@
+***
 # How to deploy to OnRender
 If you deploy without forking, your Render account will be banned.
 
-Fork this repository.
+1. Fork this repository.
 
-Then go to [Render](https://render.com/)
+2. Then go to [Render](https://render.com/)
 
-Signup/Login
+3. Signup/Login
 
-Click "New +"
+4. Click "New +"
 
-Click Web Service
+5. Click Web Service
 
-Paste in forked link.
+6. Paste in forked link.
 
-Name the sitr.
+7. Name the site.
 
+8. Make Build Command `npm install`
 
+9. Make Start Command `node .`
 
-Make Build Command `npm install`
+10. Scroll down and click "Create Web Service"
 
-Make Start Command `node .`
-
-Scroll down and click "Create Web Service"
+***
